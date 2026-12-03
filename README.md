@@ -176,3 +176,5 @@ The code in this repository is under the MIT licence (see [LICENSE](LICENSE)); v
 
 VST2 is a deprecated Steinberg format; this project uses a hand-written ABI header and is for personal, non-commercial
 experimentation on hardware you own. No Akai content is redistributed. Editing `MPC.settings` is at your own risk; back it up first.
+
+https://mpcplugins.github.io/badge/tribea.svg
